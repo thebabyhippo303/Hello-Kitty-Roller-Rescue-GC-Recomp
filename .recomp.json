@@ -1,0 +1,23 @@
+{
+  "$schema": "https://recomp.fyi/schema/v1.json",
+  "game": "Hello Kitty Roller Rescue",
+  "system": "GameCube",
+  "type": "recomp",
+  "original": {
+    "region": "USA",
+    "serial": "GH6EAF"
+  },
+  "project": "Hello Kitty Roller Rescue Recomp",
+  "status": "in-progress",
+  "targets": [
+    "Linux",
+    "Windows",
+    "Android"
+  ],
+  "toolchain": [
+    "Nimbus Lifter",
+    "Kami-No-Shinden",
+    "Eye of Providence"
+  ],
+  "approach": "Ahead-of-time static recompilation of the game's PowerPC code to C, with a native host and a Vulkan renderer"
+}

@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+  <string name="app_name" translatable="false">Hello Kitty Roller Rescue</string>
+  <string name="shader_seed_digest" translatable="false" />
+  <string name="eop_version" translatable="false">v0.1.16</string>
+  <string name="kami_version" translatable="false">main @ 9e01e42</string>
+  <string-array name="game_ids" translatable="false">
+    <item>GH6EAF</item>
+  </string-array>
+  <string-array name="game_titles" translatable="false">
+    <item>Hello Kitty Roller Rescue</item>
+  </string-array>
+  <string-array name="game_dols" translatable="false">
+    <item>ff15a273cecdd8d008f34df46d99282d0861e67143cadf5b5666b7fb63968b5a</item>
+  </string-array>
+  <string-array name="game_rels" translatable="false">
+    <item />
+  </string-array>
+  <string-array name="game_idles" translatable="false">
+    <item />
+  </string-array>
+  <string-array name="game_shader_seeds" translatable="false">
+    <item />
+  </string-array>
+  <integer-array name="game_fps" translatable="false">
+    <item>0</item>
+  </integer-array>
+</resources>

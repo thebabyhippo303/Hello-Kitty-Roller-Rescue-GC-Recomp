@@ -1,0 +1,26 @@
+{
+  "title": "Hello Kitty Roller Rescue",
+  "slug": "hello-kitty-roller-rescue-gh6eaf",
+  "version": "0.1.0",
+  "android_package": "org.nimbusrecomp.hellokittyrollerrescue",
+  "games": [
+    {
+      "id": "GH6EAF",
+      "title": "Hello Kitty Roller Rescue",
+      "console": "gc",
+      "main_dol_sha256": "ff15a273cecdd8d008f34df46d99282d0861e67143cadf5b5666b7fb63968b5a",
+      "target_fps": 0,
+      "idle": "",
+      "lift": {
+        "folder": "lift",
+        "options": [
+          "--pipeline",
+          "chain",
+          "--opt",
+          "O2"
+        ],
+        "disc_files": []
+      }
+    }
+  ]
+}
