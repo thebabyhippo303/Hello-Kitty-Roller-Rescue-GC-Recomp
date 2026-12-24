@@ -6,13 +6,13 @@
 
 `build.py` checks the game ID and `main.dol` before it uses a disc.
 
-## Finished programs, version 0.1.2
+## Finished programs, version 0.1.3
 
 | System | File | SHA-256 |
 | :--- | :--- | :--- |
-| Linux x86-64 | `hello-kitty-roller-rescue-gh6eaf-linux-x86_64.run` | `0cad7583f11a488b572a801fb2fff1aa26093b34accacf0893d42dc00b5546c3` |
-| Windows x64 | `hello-kitty-roller-rescue-gh6eaf-windows-x86_64.exe` | `0fbd8a290209a185e41ddb29077240468abfb9a515863e8da8166cf10d7ddd23` |
-| Android arm64 | `hello-kitty-roller-rescue-gh6eaf-android-arm64.apk` | `1418bf2e379876181e862ebdba091e6c55645b9672665cd831d393af059d6449` |
+| Linux x86-64 | `hello-kitty-roller-rescue-gh6eaf-linux-x86_64.run` | `72ada60519227c847b83296322f45cd067a17b78b85ab8fdc676eb907b203ee1` |
+| Windows x64 | `hello-kitty-roller-rescue-gh6eaf-windows-x86_64.exe` | `e1026300b0eb3ee29ea3aa7f4639c4fa606ca14c6decaeda425c76f3ac349876` |
+| Android arm64 | `hello-kitty-roller-rescue-gh6eaf-android-arm64.apk` | `8f55d5e0c1d9481dc312c065d8d20e0bb7ba3e1c5f7b6291c9fa2a4af84a8ed8` |
 
 These record how the programs were made. They don't say how far the game has been played.
 
@@ -20,8 +20,8 @@ These record how the programs were made. They don't say how far the game has bee
 
 | Part | Source | Revision |
 | :--- | :--- | :--- |
-| Host | https://github.com/thebabyhippo303/Kami-No-Shinden | `9e01e422b768555d38527932767de7668082ea2d` |
-| Renderer | https://github.com/thebabyhippo303/eye-of-providence | `v0.1.18` |
+| Host | https://github.com/thebabyhippo303/Kami-No-Shinden | `5edcd97a8040bb4d02544514998df20b15785244` |
+| Renderer | https://github.com/thebabyhippo303/eye-of-providence | `v0.1.21` |
 | Lifter | https://github.com/thebabyhippo303/Nimbus-Lifter | `3afce85e80091062fe991789825548c9d95c1408` |
 | SDL 3.4.10 | https://github.com/libsdl-org/SDL | `12b34280415ec8418c864408b93d008a20a6530687ee613d60bfbd20411f2785` (archive SHA-256) |
 
