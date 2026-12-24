@@ -19,6 +19,9 @@
 </div>
 
 ---
+Runs multiple hundred FPS and stable. What is this? TNRP has created something called the Recomp Die Press, which combines the nimbus lifter, kami gamecube host, eye of providence renderer to lift, profile, compile, and press games into three platforms. Recomp Die Press is not yet released. 
+Right now it brings up games with unheard of speed only leaving game specific mods to be done (coming soon). 
+RDP, made BeyBlade v.0.2.0, Darkened Skye, Cars, Finding Nemo, and now Hello Kitty Roller Rink. Focusing gamecube for RDP first.
 
 A native static-recompilation port of **Hello Kitty Roller Rescue** (GameCube, USA, `GH6EAF`) built with the TNRP method and part of **[nimbusrecomp.org](https://nimbusrecomp.org)**: the game's PowerPC code is translated ahead of time to C (**[Nimbus Lifter](https://github.com/thebabyhippo303/Nimbus-Lifter)**) and built natively for your system. A clean GPL-3.0 host (**[Kami-No-Shinden](https://github.com/thebabyhippo303/Kami-No-Shinden)**) supplies guest RAM, Flipper device registers, timing and interrupts, controllers, memory card, disc I/O, and audio mixing, while **[Eye of Providence](https://github.com/thebabyhippo303/eye-of-providence) (EoP)** renders graphics directly over Vulkan. There is no emulator and no interpreter anywhere in this project, and no fallback path.
 
