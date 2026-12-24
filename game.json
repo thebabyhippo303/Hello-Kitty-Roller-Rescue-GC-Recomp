@@ -1,7 +1,7 @@
 {
   "title": "Hello Kitty Roller Rescue",
   "slug": "hello-kitty-roller-rescue-gh6eaf",
-  "version": "0.1.1",
+  "version": "0.1.2",
   "android_package": "org.nimbusrecomp.hellokittyrollerrescue",
   "games": [
     {
